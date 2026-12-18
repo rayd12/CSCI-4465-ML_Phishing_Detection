@@ -1,0 +1,7 @@
+actual,quantile,url_chars,host_chars,path_chars,query_chars,digits,punctuation,subdomains,https,ip_host,LineOfCode,NoOfImage,NoOfCSS,NoOfJS,NoOfSelfRef,NoOfExternalRef
+legitimate,0.25,24.0,16.0,0.0,0.0,0.0,5.0,1.0,1.0,0.0,614.0,13.0,3.0,8.0,35.0,17.0
+legitimate,0.5,27.0,19.0,0.0,0.0,0.0,5.0,1.0,1.0,0.0,1111.0,25.0,6.0,14.0,76.0,46.0
+legitimate,0.75,30.0,22.0,0.0,0.0,0.0,5.0,1.0,1.0,0.0,2103.0,48.0,13.0,23.0,140.0,106.0
+phishing,0.25,26.0,17.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0
+phishing,0.5,34.0,22.0,1.0,0.0,0.0,6.0,1.0,0.0,0.0,13.0,0.0,0.0,0.0,0.0,0.0
+phishing,0.75,47.0,29.0,4.0,0.0,5.0,8.0,1.0,1.0,0.0,95.0,0.0,0.0,0.0,0.0,1.0

@@ -1,0 +1,17 @@
+split,model,inputs,slice,n,tn,fp,fn,tp,precision,recall,fpr
+grouped,Boosted trees,URL,familiar in training,0,0,0,0,0,,,
+grouped,Boosted trees,URL + page,familiar in training,0,0,0,0,0,,,
+grouped,Boosted trees,URL,unfamiliar in training,35755,20076,164,95,15420,0.989476386036961,0.9938768933290364,0.008102766798418972
+grouped,Boosted trees,URL + page,unfamiliar in training,35755,20150,90,0,15515,0.9942326177507209,1.0,0.004446640316205534
+grouped,Boosted trees,URL,single URL in test domain,28487,19547,154,21,8765,0.9827334903016033,0.9976098338265422,0.007816862088218872
+grouped,Boosted trees,URL + page,single URL in test domain,28487,19611,90,0,8786,0.9898602974312753,1.0,0.0045682960255824575
+grouped,Boosted trees,URL,multiple URLs in test domain,7268,529,10,74,6655,0.9984996249062266,0.9890028235993461,0.01855287569573284
+grouped,Boosted trees,URL + page,multiple URLs in test domain,7268,539,0,0,6729,1.0,1.0,0.0
+random,Boosted trees,URL,familiar in training,6398,431,30,56,5881,0.9949247166300118,0.9905676267475155,0.0650759219088937
+random,Boosted trees,URL + page,familiar in training,6398,460,1,0,5937,0.9998315931289997,1.0,0.0021691973969631237
+random,Boosted trees,URL,unfamiliar in training,28908,19623,144,27,9114,0.9844458846403111,0.9970462750246144,0.007284868720594931
+random,Boosted trees,URL + page,unfamiliar in training,28908,19740,27,1,9140,0.9970546525580888,0.9998906027786895,0.0013659128851115495
+random,Boosted trees,URL,single URL in test domain,30550,19766,152,57,10575,0.9858301482241074,0.9946388261851016,0.007631288281956019
+random,Boosted trees,URL + page,single URL in test domain,30550,19890,28,1,10631,0.9973731119241955,0.9999059443190369,0.0014057636308866352
+random,Boosted trees,URL,multiple URLs in test domain,4756,288,22,26,4420,0.995047276001801,0.9941520467836257,0.07096774193548387
+random,Boosted trees,URL + page,multiple URLs in test domain,4756,310,0,0,4446,1.0,1.0,0.0

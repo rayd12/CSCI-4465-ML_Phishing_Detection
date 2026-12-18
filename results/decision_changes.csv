@@ -1,0 +1,17 @@
+split,actual,url_alert,page_alert,count
+grouped,legitimate,0,0,19993
+grouped,legitimate,0,1,83
+grouped,legitimate,1,0,157
+grouped,legitimate,1,1,7
+grouped,phishing,0,0,0
+grouped,phishing,0,1,95
+grouped,phishing,1,0,0
+grouped,phishing,1,1,15420
+random,legitimate,0,0,20036
+random,legitimate,0,1,18
+random,legitimate,1,0,164
+random,legitimate,1,1,10
+random,phishing,0,0,1
+random,phishing,0,1,82
+random,phishing,1,0,0
+random,phishing,1,1,14995

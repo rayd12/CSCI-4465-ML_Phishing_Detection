@@ -1,0 +1,3 @@
+split,family,setting,mean_partial_auc
+grouped,Boosted trees,15,0.9964619158510821
+random,Boosted trees,31,0.9963563623308372

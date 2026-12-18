@@ -1,0 +1,13 @@
+{
+  "raw_rows": 235795,
+  "raw_legitimate": 134850,
+  "raw_phishing": 100945,
+  "exact_copies_removed": 425,
+  "conflicting_exact_urls": 0,
+  "retained": 235370,
+  "groups": 197301,
+  "repeated_groups": 7463,
+  "rows_in_repeated_groups": 45532,
+  "host_fallbacks": 0,
+  "missing_model_values": 0
+}

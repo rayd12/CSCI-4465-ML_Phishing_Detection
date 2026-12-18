@@ -1,0 +1,7 @@
+split,partition,urls,domains,legitimate,phishing,familiar_urls
+random,train,164759,139938,94395,70364,164759
+random,validation,35305,31366,20227,15078,6372
+random,test,35306,31351,20228,15078,6398
+grouped,train,164166,138110,94481,69685,164166
+grouped,validation,35449,29595,20129,15320,0
+grouped,test,35755,29596,20240,15515,0

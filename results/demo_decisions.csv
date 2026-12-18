@@ -1,0 +1,4 @@
+URL,decision
+https://www.example.org,no alert
+https://example.com/about,review
+missing-scheme.example,invalid input
